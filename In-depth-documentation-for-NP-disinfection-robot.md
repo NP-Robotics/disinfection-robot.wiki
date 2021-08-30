@@ -8,6 +8,8 @@ The second way is to clone the repository as per the instructions in README.md o
 
 # Important tools used:
 
+Learn how to utilise the tools below.
+
 Yarn: package manager
 
 Docker: run the project on any machine via a Docker image
